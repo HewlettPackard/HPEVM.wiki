@@ -1,4 +1,3 @@
-# VotlDB README:
 ### Docker
   * Using ubuntu 14.04: docker pull ubuntu:14:04
   * Initial docker image: docker run -it --memory="16G" --memory-swap="16G" -v /home/tdc/git:/mnt ubuntu:14.04
