@@ -1,5 +1,15 @@
 # VotlDB README:
 ***
+# Docker
+  * Using ubuntu 14.04: docker pull ubuntu:14:04
+  * Initial docker image: docker run -it --memory="16G" --memory-swap="16G" -v /home/tdc/git:/mnt ubuntu:14.04
+  * Install necessary package: apt-get install build-essential openjdk-7-jdk Dialog screen python vim
+  * Build the Voltdb code: ant -Djmemcheck=NO_MEMCHECK
+
+# Run Voltdb TPC-C in the same docker image
+  * Run Server: ./run.sh server
+  * Run Client: ./run.sh client
+
 ### To mount the folder in the docker container, please use the following command. 
 docker run -it -v /home/tdc:/mnt ff2b55a78ebe  
 docker run -it -v [system folder:docker mount path] [Docker **image** ID]
