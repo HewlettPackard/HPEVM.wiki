@@ -1,4 +1,11 @@
 VoltDB Version 4.9.10: https://github.com/VoltDB/voltdb/releases/tag/voltdb-4.9.10
+## To do under bare metal machine
+  * Download the VoltDB and place to your target folder
+  * Install the necessary package: apt-get install build-essential openjdk-7-jdk Dialog screen python vim
+  * Build the Voltdb code in your target folder: ant -Djmemcheck=NO_MEMCHECK
+  * Run the TPC-C benchmark in the following path: $VoltDB/tests/test_apps/tpcc/
+  * Run Server: ./run.sh server &
+  * Run Client: ./run.sh client &
 
 ## To do experiments under the docker
 ### Docker
