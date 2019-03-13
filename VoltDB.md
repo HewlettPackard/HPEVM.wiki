@@ -1,8 +1,9 @@
 VoltDB Version 4.9.10: https://github.com/VoltDB/voltdb/releases/tag/voltdb-4.9.10
 
+## To do experiments under the docker
 ### Docker
-  * Using ubuntu 14.04: docker pull ubuntu:14:04
-  * Initial docker image: docker run -it --memory="16G" --memory-swap="16G" -v /home/tdc/git:/mnt ubuntu:14.04
+  * Using ubuntu 16.04: docker pull ubuntu:16:04
+  * Initial docker image: docker run -it --memory="16G" --memory-swap="16G" -v /home/tdc/git:/mnt ubuntu:16.04
   * Install necessary package: apt-get install build-essential openjdk-7-jdk Dialog screen python vim
   * Build the Voltdb code: ant -Djmemcheck=NO_MEMCHECK
 
