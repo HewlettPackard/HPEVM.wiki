@@ -1,3 +1,5 @@
+VoltDB Version 4.9.10: https://github.com/VoltDB/voltdb/releases/tag/voltdb-4.9.10
+
 ### Docker
   * Using ubuntu 14.04: docker pull ubuntu:14:04
   * Initial docker image: docker run -it --memory="16G" --memory-swap="16G" -v /home/tdc/git:/mnt ubuntu:14.04
@@ -7,6 +9,18 @@
 ### Run Voltdb TPC-C in the same docker image
   * Run Server: ./run.sh server
   * Run Client: ./run.sh client
+
+### To mount the folder in the docker container, please use the following command. 
+docker run -it -v /home/tdc:/mnt ff2b55a78ebe  
+docker run -it -v [system folder:docker mount path] [Docker **image** ID]
+
+### To limit the docker memory, please use the following command.  
+docker update --memory="16g" --memory-swap="32g" 4d8cca49af52  
+docker update [Physical memory][Physical memory + swap][Docker **container** ID]
+
+To limit the docker memory, please use the following command.
+docker update --memory="16g" --memory-swap="32g" 4d8cca49af52
+docker update [Physical memory][Physical memory + swap][Docker container ID]
 
 ### TODO:  
 Modify the Java code for dumping the performance results during the testing.  
