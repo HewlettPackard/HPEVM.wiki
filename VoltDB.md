@@ -18,6 +18,13 @@ VoltDB Version 4.9.10: https://github.com/VoltDB/voltdb/releases/tag/voltdb-4.9.
   * Run Server: ./run.sh server
   * Run Client: ./run.sh client
 
+## Tuning the DB size
+  * Modify $VoltDB/tests/test_apps/tpcc/run.sh
+  * duration - Run time (sec)
+  * warehouses - Based on the official document, one warehouse costs about 86 MB. The implementation in here may be different. 
+  * scalefactor - The number of rows in warehouses table
+
+## Reference:
 ### To mount the folder in the docker container, please use the following command. 
 docker run -it -v /home/tdc:/mnt ff2b55a78ebe  
 docker run -it -v [system folder:docker mount path] [Docker **image** ID]
@@ -29,6 +36,8 @@ docker update [Physical memory][Physical memory + swap][Docker **container** ID]
 To limit the docker memory, please use the following command.
 docker update --memory="16g" --memory-swap="32g" 4d8cca49af52
 docker update [Physical memory][Physical memory + swap][Docker container ID]
+
+
 
 ### TODO:  
 Modify the Java code for dumping the performance results during the testing.  
