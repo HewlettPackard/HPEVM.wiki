@@ -33,3 +33,6 @@ docker update [Physical memory][Physical memory + swap][Docker container ID]
 ### TODO:  
 Modify the Java code for dumping the performance results during the testing.  
 https://github.com/VoltDB/voltdb/blob/master/tests/test_apps/tpcc/client/com/MyTPCC.java
+
+Contact: Clay - clayc@hpe.com  Andy - andy.liang@hpe.com
+ 
