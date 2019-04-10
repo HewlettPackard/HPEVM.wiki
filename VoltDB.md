@@ -3,7 +3,7 @@ VoltDB Version 4.9.10: https://github.com/VoltDB/voltdb/releases/tag/voltdb-4.9.
   * Download the VoltDB and place to your target folder
   * Install the necessary package:
      - Ubuntu: apt-get install build-essential openjdk-7-jdk Dialog screen python vim
-     - CentOS: yum groupinstall 'Development Tools'; yum install -y java-1.7.0-openjdk.x86_64
+     - CentOS: yum groupinstall 'Development Tools'; yum install -y java-1.7.0-openjdk-devel.x86_64 java-1.7.0-openjdk.x86_64. Then install ant 1.9.x following [link](https://www.linuxhelp.com/how-to-install-apache-ant-in-centos-7)
 
   * Build the Voltdb code in your target folder: ant -Djmemcheck=NO_MEMCHECK
   * Run the TPC-C benchmark in the following path: $VoltDB/tests/test_apps/tpcc/
